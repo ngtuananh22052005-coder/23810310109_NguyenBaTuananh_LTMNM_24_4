@@ -114,3 +114,5 @@ student-manager/
 ## License
 
 GPL-2.0+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/8d29c3b3-8f5d-487e-bf5d-e6644b969a2e" />
+
