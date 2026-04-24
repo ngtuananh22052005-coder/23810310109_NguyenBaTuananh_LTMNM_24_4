@@ -1,0 +1,146 @@
+/* ============================================================
+   Student Manager - Frontend Styles
+   ============================================================ */
+
+/* Wrapper chính */
+.sm-student-list-wrapper {
+    margin: 30px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, sans-serif;
+}
+
+/* Tiêu đề bảng */
+.sm-table-title {
+    font-size: 1.6em;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #0073aa;
+}
+
+.sm-table-title .sm-total-count {
+    font-size: 0.65em;
+    font-weight: 400;
+    color: #666;
+    margin-left: 8px;
+}
+
+/* Responsive wrapper */
+.sm-table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Bảng sinh viên */
+.sm-student-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    font-size: 0.95em;
+}
+
+/* Header bảng */
+.sm-student-table thead tr {
+    background: linear-gradient(135deg, #0073aa 0%, #005177 100%);
+    color: #ffffff;
+}
+
+.sm-student-table thead th {
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.9em;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    border: none;
+}
+
+/* Các cột cụ thể */
+.sm-student-table .col-stt {
+    width: 60px;
+    text-align: center;
+}
+
+.sm-student-table .col-mssv {
+    width: 140px;
+}
+
+.sm-student-table .col-hoten {
+    min-width: 180px;
+}
+
+.sm-student-table .col-lop {
+    min-width: 180px;
+}
+
+.sm-student-table .col-ngaysinh {
+    width: 120px;
+    white-space: nowrap;
+}
+
+/* Body bảng */
+.sm-student-table tbody tr {
+    transition: background-color 0.2s ease;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.sm-student-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.sm-student-table tbody tr.odd {
+    background-color: #ffffff;
+}
+
+.sm-student-table tbody tr.even {
+    background-color: #f7f9fc;
+}
+
+.sm-student-table tbody tr:hover {
+    background-color: #e8f4fd;
+}
+
+.sm-student-table tbody td {
+    padding: 12px 16px;
+    color: #333;
+    vertical-align: middle;
+    border: none;
+}
+
+.sm-student-table tbody td.col-stt {
+    text-align: center;
+    color: #888;
+    font-size: 0.85em;
+}
+
+.sm-student-table tbody td.col-mssv strong {
+    color: #0073aa;
+    font-weight: 600;
+}
+
+/* Thông báo không có sinh viên */
+.sm-no-students {
+    padding: 30px;
+    text-align: center;
+    background-color: #f9f9f9;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    color: #888;
+    font-size: 1em;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media screen and (max-width: 600px) {
+    .sm-student-table thead th,
+    .sm-student-table tbody td {
+        padding: 10px 12px;
+        font-size: 0.85em;
+    }
+
+    .sm-table-title {
+        font-size: 1.3em;
+    }
+}

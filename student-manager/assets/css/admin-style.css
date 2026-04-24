@@ -1,0 +1,46 @@
+/* ============================================================
+   Student Manager - Admin Styles
+   ============================================================ */
+
+/* Bảng meta box */
+.sm-meta-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.sm-meta-table th,
+.sm-meta-table td {
+    padding: 12px 10px;
+    vertical-align: top;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sm-meta-table th {
+    width: 220px;
+    font-weight: 600;
+    color: #23282d;
+    text-align: left;
+}
+
+.sm-meta-table tr:last-child th,
+.sm-meta-table tr:last-child td {
+    border-bottom: none;
+}
+
+.sm-meta-table .required {
+    color: #dc3232;
+    margin-left: 3px;
+}
+
+.sm-meta-table input[type="text"],
+.sm-meta-table input[type="date"],
+.sm-meta-table select {
+    width: 100%;
+    max-width: 400px;
+}
+
+.sm-meta-table .description {
+    color: #666;
+    font-size: 0.85em;
+    margin-top: 5px;
+}
